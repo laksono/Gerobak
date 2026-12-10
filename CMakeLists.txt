@@ -11,8 +11,10 @@ endif()
 # --------------------------------------------------------------------------
 # Core target
 # --------------------------------------------------------------------------
-add_executable(stencil_bench stencil_bench.c)
+add_executable(stencil_bench stencil/stencil_bench.c)
 target_link_libraries(stencil_bench PRIVATE m)
+
+add_executable(tma_benchmark tma/tma_benchmark.c)
 
 target_compile_options(stencil_bench PRIVATE
   -O2
