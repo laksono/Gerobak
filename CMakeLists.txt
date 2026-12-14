@@ -14,7 +14,8 @@ endif()
 add_executable(stencil_bench stencil/stencil_bench.c)
 target_link_libraries(stencil_bench PRIVATE m)
 
-add_executable(tma_benchmark tma/tma_benchmark.c)
+add_executable(tma_benchmark tma/tma_benchmark.c tma/mem_util.c)
+add_executable(tma_bench tma/tma_bench.c)
 
 target_compile_options(stencil_bench PRIVATE
   -O2
